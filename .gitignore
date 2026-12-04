@@ -1,0 +1,26 @@
+# Build artifacts (TASM/TLINK)
+*.OBJ
+*.obj
+*.EXE
+*.exe
+*.MAP
+*.map
+*.TD
+*.td
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+
+# OS
+.DS_Store
+
+# Local workspace files
+PROJECT_STATE.md
+.opencode/
